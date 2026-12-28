@@ -1,0 +1,62 @@
+title: StarrLog
+description: Track Brawl Stars player stats, club profiles, ranked battle logs, and global brawler win rates with no account required.
+lang: en-US
+email: info@starrlog.org
+
+url: https://starrlog.org
+
+# No gem theme: pages use the custom layouts in _layouts/
+# and the stylesheets in assets/css/.
+theme: null
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Links in the header and footer.
+nav:
+  - title: Home
+    url: /
+  - title: Privacy Policy
+    url: /privacy/
+  - title: Terms of Service
+    url: /TERMS
+
+# Verified external links.
+links:
+  google_play: https://play.google.com/store/apps/details?id=com.rohanito.starrlog
+  app_store: "" # TBD — iOS version in development (coming soon)
+  discord: https://discord.gg/xXjS8eXNJ
+  x: https://x.com/StarrLogBS
+  instagram: "" # Add your Instagram profile URL
+  facebook: "" # Add your Facebook page URL
+  youtube: "" # Add your YouTube channel URL
+  tiktok: "" # Add your TikTok profile URL
+  github: https://github.com/StarrLog
+
+twitter:
+  username: StarrLogBS
+  card: summary
+
+social:
+  name: StarrLog
+  links:
+    - https://play.google.com/store/apps/details?id=com.rohanito.starrlog
+    - https://discord.gg/xXjS8eXNJ
+    - https://x.com/StarrLogBS
+    - https://github.com/StarrLog
+
+# App icon shown next to the name in the header. It should be black artwork on a
+# transparent background; it is turned white automatically in dark mode.
+logo: /assets/logo.png
+
+# Small print at the bottom of every page (Markdown allowed).
+footer_note: >-
+  This material is unofficial and is not endorsed by Supercell. For more information see
+  Supercell's Fan Content Policy:
+  [www.supercell.com/fan-content-policy](https://supercell.com/fan-content-policy).
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

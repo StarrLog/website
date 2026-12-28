@@ -1,0 +1,15 @@
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('starrlog-theme');
+      if (saved === 'light' || saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', saved);
+        var color = saved === 'dark' ? '#000000' : '#ffffff';
+        var metas = document.querySelectorAll('meta[name="theme-color"]');
+        for (var i = 0; i < metas.length; i++) {
+          metas[i].setAttribute('content', color);
+        }
+      }
+    } catch (e) {}
+  })();
+</script>

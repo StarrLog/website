@@ -1,0 +1,27 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__row">
+      <p class="site-footer__copy">&copy; {{ site.time | date: '%Y' }} {{ site.title }}</p>
+      <nav class="site-footer__nav" aria-label="Footer">
+        {%- for item in site.nav %}
+        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+        {%- endfor %}
+        {%- if site.links.discord %}
+        <a href="{{ site.links.discord }}" target="_blank" rel="noopener noreferrer">Discord</a>
+        {%- endif %}
+        {%- if site.links.x %}
+        <a href="{{ site.links.x }}" target="_blank" rel="noopener noreferrer">X</a>
+        {%- endif %}
+        {%- if site.links.github %}
+        <a href="{{ site.links.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+        {%- endif %}
+        {%- if site.email %}
+        <a href="mailto:{{ site.email }}">Contact</a>
+        {%- endif %}
+      </nav>
+    </div>
+    {%- if site.footer_note %}
+    <div class="site-footer__note">{{ site.footer_note | markdownify }}</div>
+    {%- endif %}
+  </div>
+</footer>

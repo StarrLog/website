@@ -1,0 +1,28 @@
+{%- assign current_url = page.url | remove: 'index.html' | remove: '.html' %}
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      {%- if site.logo %}
+      <img class="brand__logo" src="{{ site.logo | relative_url }}" alt="" width="36" height="36">
+      {%- endif %}
+      <span class="brand__name">{{ site.title }}</span>
+      {%- if page.layout != 'landing' %}
+      <span class="brand__section">Legal</span>
+      {%- endif %}
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      {%- for item in site.nav %}
+      <a class="site-nav__link" href="{{ item.url | relative_url }}"{% if item.url == current_url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {%- endfor %}
+    </nav>
+    <button type="button" class="theme-toggle" id="theme-toggle" hidden aria-label="Switch to dark theme" aria-pressed="false" title="Toggle theme">
+      <svg class="icon theme-toggle__sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+      </svg>
+      <svg class="icon theme-toggle__moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+      </svg>
+    </button>
+  </div>
+</header>

@@ -1,0 +1,52 @@
+<script>
+  (function () {
+    var btn = document.getElementById('theme-toggle');
+    if (!btn) return;
+    var root = document.documentElement;
+    var darkMedia = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+    function effectiveTheme() {
+      var explicit = root.getAttribute('data-theme');
+      if (explicit === 'dark' || explicit === 'light') return explicit;
+      return darkMedia && darkMedia.matches ? 'dark' : 'light';
+    }
+
+    function syncThemeColor(theme) {
+      var color = theme === 'dark' ? '#000000' : '#ffffff';
+      var metas = document.querySelectorAll('meta[name="theme-color"]');
+      for (var i = 0; i < metas.length; i++) {
+        metas[i].setAttribute('content', color);
+      }
+    }
+
+    function syncButton() {
+      var isDark = effectiveTheme() === 'dark';
+      btn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+      btn.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
+      btn.setAttribute('title', isDark ? 'Switch to light theme' : 'Switch to dark theme');
+    }
+
+    btn.hidden = false;
+    syncButton();
+
+    btn.addEventListener('click', function () {
+      var next = effectiveTheme() === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try {
+        localStorage.setItem('starrlog-theme', next);
+      } catch (e) {}
+      syncThemeColor(next);
+      syncButton();
+    });
+
+    if (darkMedia) {
+      var onChange = function () {
+        if (!root.getAttribute('data-theme')) {
+          syncButton();
+        }
+      };
+      if (darkMedia.addEventListener) darkMedia.addEventListener('change', onChange);
+      else if (darkMedia.addListener) darkMedia.addListener(onChange);
+    }
+  })();
+</script>
