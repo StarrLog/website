@@ -11,6 +11,7 @@ theme: null
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 # Links in the header and footer.
 nav:
@@ -19,7 +20,7 @@ nav:
   - title: Privacy Policy
     url: /privacy/
   - title: Terms of Service
-    url: /TERMS
+    url: /terms/
 
 # Verified external links.
 links:

@@ -56,4 +56,4 @@ If you have any questions about this Privacy Policy, please contact us at:
 *   **Email:** [info@starrlog.org](mailto:info@starrlog.org)
 *   **GitHub:** [StarrLog](https://github.com/StarrLog)
 
-[Read our Terms of Service here](/TERMS)
+[Read our Terms of Service here](/terms/)
