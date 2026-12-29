@@ -26,12 +26,12 @@ nav:
 links:
   google_play: https://play.google.com/store/apps/details?id=com.rohanito.starrlog
   app_store: "" # TBD — iOS version in development (coming soon)
-  discord: https://discord.gg/xXjS8eXNJ
+  discord: "" # Deactivated
   x: https://x.com/StarrLogBS
-  instagram: "" # Add your Instagram profile URL
-  facebook: "" # Add your Facebook page URL
-  youtube: "" # Add your YouTube channel URL
-  tiktok: "" # Add your TikTok profile URL
+  instagram: https://www.instagram.com/starrlogbs/
+  facebook: https://www.facebook.com/profile.php?id=61596591050983
+  youtube: https://www.youtube.com/@starrlogbs
+  tiktok: https://www.tiktok.com/@starrlog
   github: https://github.com/StarrLog
 
 twitter:
@@ -42,8 +42,11 @@ social:
   name: StarrLog
   links:
     - https://play.google.com/store/apps/details?id=com.rohanito.starrlog
-    - https://discord.gg/xXjS8eXNJ
     - https://x.com/StarrLogBS
+    - https://www.instagram.com/starrlogbs/
+    - https://www.facebook.com/profile.php?id=61596591050983
+    - https://www.youtube.com/@starrlogbs
+    - https://www.tiktok.com/@starrlog
     - https://github.com/StarrLog
 
 # App icon shown next to the name in the header. It should be black artwork on a

@@ -6,8 +6,9 @@
         {%- for item in site.nav %}
         <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
         {%- endfor %}
-        {%- if site.links.discord %}
-        <a href="{{ site.links.discord }}" target="_blank" rel="noopener noreferrer">Discord</a>
+        {%- assign discord_url = site.links.discord | default: "" | strip -%}
+        {%- if discord_url != "" %}
+        <a href="{{ discord_url }}" target="_blank" rel="noopener noreferrer">Discord</a>
         {%- endif %}
         {%- if site.links.x %}
         <a href="{{ site.links.x }}" target="_blank" rel="noopener noreferrer">X</a>
