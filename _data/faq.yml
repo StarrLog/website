@@ -3,21 +3,27 @@
     Enter any Brawl Stars player or club tag (#TAG) to look up public profile stats,
     recent matches, Best-of-3 Ranked sets, Brawler progression, and global meta win
     rates powered by the official Brawl Stars API.
+- question: Where do I find my Brawl Stars player or club tag?
+  answer: >-
+    Open Brawl Stars and tap your profile icon in the top-left corner—your player
+    tag is the code starting with # directly below your profile picture (for example,
+    #2CVCG9V2GR). For a club tag, open your club's profile screen and copy the #TAG
+    listed below the club name.
 - question: Do I need an account or Supercell ID login?
   answer: >-
     No. StarrLog does not require an account, email address, or Supercell login.
     Your favorite players, recent search history, and app theme preferences are stored
     locally on your device.
-- question: How do profile updates and Lifetime VIP work?
+- question: How do profile updates and StarrLog+ work?
   answer: >-
     Profiles can be manually refreshed after a 5-minute cooldown. Free users can watch
-    a short rewarded ad to update or unlock temporary ad-free themes, while the optional
-    one-time Lifetime VIP upgrade via Google Play Billing removes ads permanently,
-    skips update ad prompts, and expands background sync to your top 10 favorites.
+    a short rewarded ad to refresh, while the optional one-time StarrLog+ upgrade via
+    Google Play Billing removes ads permanently, skips update ad prompts, and expands
+    background sync to your top 10 favorites.
 - question: Is StarrLog available on iOS?
   answer: >-
-    StarrLog is currently live on Android via Google Play. An iOS version built with
-    Compose Multiplatform is in active development and coming soon.
+    StarrLog is currently live on Android via Google Play. An iOS version is in
+    active development and coming soon.
 - question: Is StarrLog affiliated with Supercell?
   answer: >-
     No. StarrLog is an unofficial fan-made companion app and is not endorsed by

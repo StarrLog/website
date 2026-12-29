@@ -2,7 +2,6 @@
 layout: landing
 title: Brawl Stars Stats & Battle Log Tracker
 description: Track Brawl Stars player stats, club profiles, ranked battle logs, and global brawler win rates. Free, lightweight, and private with no account required.
-image: /assets/apple-touch-icon.png
 permalink: /
 ---
 
@@ -40,9 +39,9 @@ permalink: /
     </div>
 
     <div class="media-placeholder">
-      <video autoplay loop muted playsinline preload="metadata" poster="/assets/demo-poster.jpg" width="648" height="1340" aria-label="StarrLog mobile app walkthrough">
+      <video autoplay loop muted playsinline poster="/assets/demo-poster.webp" width="648" height="1340" aria-label="StarrLog mobile app walkthrough">
         <source src="/assets/demo.mp4" type="video/mp4">
-        <img src="/assets/demo-poster.jpg" alt="StarrLog player profile preview">
+        <img src="/assets/demo-poster.webp" alt="StarrLog player profile preview">
       </video>
       <script>
         if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -139,6 +138,7 @@ permalink: /
             {%- assign key = parts[0] -%}
             {%- assign label = parts[1] -%}
             {%- assign url = site.links[key] | default: "" | strip -%}
+            {%- if url != "" -%}
             {%- capture icon_svg -%}
               {%- case key -%}
                 {%- when "google_play" -%}
@@ -157,10 +157,7 @@ permalink: /
                   <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.74a4.85 4.85 0 0 1-1.01-.05Z"/></svg>
               {%- endcase -%}
             {%- endcapture -%}
-            {%- if url != "" -%}
             <a class="platform-link" href="{{ url }}" target="_blank" rel="noopener noreferrer">{{ icon_svg }}<span>{{ label }}</span></a>
-            {%- else -%}
-            <span class="platform-link platform-link--unlinked" aria-disabled="true" title="Add URL in _config.yml">{{ icon_svg }}<span>{{ label }}</span></span>
             {%- endif -%}
           {%- endfor -%}
         </div>
@@ -198,7 +195,8 @@ permalink: /
   "url": {{ '/' | absolute_url | jsonify }},
   "downloadUrl": {{ site.links.google_play | jsonify }},
   "installUrl": {{ site.links.google_play | jsonify }},
-  "image": {{ '/assets/apple-touch-icon.png' | absolute_url | jsonify }},
+  "image": {{ '/assets/og-image.png' | absolute_url | jsonify }},
+  "screenshot": {{ '/assets/demo-poster.webp' | absolute_url | jsonify }},
   "inLanguage": ["en", "es", "it", "fr", "tr", "de", "ru", "ko"],
   "offers": {
     "@type": "Offer",

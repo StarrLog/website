@@ -36,7 +36,7 @@ links:
 
 twitter:
   username: StarrLogBS
-  card: summary
+  card: summary_large_image
 
 social:
   name: StarrLog
@@ -64,3 +64,8 @@ defaults:
       path: ""
     values:
       layout: default
+      image:
+        path: /assets/og-image.png
+        width: 1200
+        height: 630
+        alt: "StarrLog — Brawl Stars Stats & Battle Log Tracker"

@@ -375,12 +375,6 @@ a.platform-link:hover {
   color: var(--bg);
 }
 
-.platform-link--unlinked {
-  background: var(--bg-subtle);
-  color: var(--text-muted);
-  cursor: default;
-}
-
 /* ---------- FAQ ---------- */
 
 .faq-list {
