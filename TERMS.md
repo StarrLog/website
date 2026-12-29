@@ -28,7 +28,7 @@ You are not allowed to:
 *   Abuse or intentionally overload our backend proxy servers.
 
 ## 4. In-App Purchases and Subscriptions
-StarrLog may offer in-app purchases (e.g., a "StarrLog+" upgrade) processed entirely through Google Play Billing.
+StarrLog may offer in-app purchases (e.g., an "Ads Free" upgrade) processed entirely through Google Play Billing.
 *   All transactions are handled by Google Play. We do not store or process your payment information.
 *   Refunds are subject to the Google Play Refund Policy. We cannot issue refunds directly from within the App. Please manage your purchases and subscriptions through your Google Play Account settings.
 

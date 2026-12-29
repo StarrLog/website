@@ -5,7 +5,7 @@
     rates powered by the official Brawl Stars API.
 - question: Where do I find my Brawl Stars player or club tag?
   answer: >-
-    Open Brawl Stars and tap your profile icon in the top-left corner—your player
+    Open Brawl Stars and tap your profile icon in the top-left corner. Your player
     tag is the code starting with # directly below your profile picture (for example,
     #2CVCG9V2GR). For a club tag, open your club's profile screen and copy the #TAG
     listed below the club name.
@@ -14,12 +14,14 @@
     No. StarrLog does not require an account, email address, or Supercell login.
     Your favorite players, recent search history, and app theme preferences are stored
     locally on your device.
-- question: How do profile updates and StarrLog+ work?
+- question: How do profile updates and Ads Free work?
   answer: >-
     Profiles can be manually refreshed after a 5-minute cooldown. Free users can watch
-    a short rewarded ad to refresh, while the optional one-time StarrLog+ upgrade via
+    a short rewarded ad to refresh, while the optional one-time Ads Free upgrade via
     Google Play Billing removes ads permanently, skips update ad prompts, and expands
-    background sync to your top 10 favorites.
+    background sync to your top 10 favorites. Normal background sync tries to run
+    every hour, though actual timing depends on your device, while an active boost
+    checks a profile every 8 minutes.
 - question: Is StarrLog available on iOS?
   answer: >-
     StarrLog is currently live on Android via Google Play. An iOS version is in
